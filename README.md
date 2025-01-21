@@ -51,8 +51,9 @@ Bei beiden Versionen (Python & Web) wird eingegebener Text analysiert und bestim
 
 ### Binary nutzen
 
-Im Ordner `dist` findest du ggf. eine vorkompilierte `.exe` (unter Windows).  
-- **Doppelklick** auf `obfuskator.exe` oder `obfuskator` öffnet direkt das Programm, ohne Python-Installation.
+Vorkompilierte Binarys finden sich hier: [Windows](https://www.victorgiers.com/obfuskate_html/bin/obfuskate.exe) [Mac](https://www.victorgiers.com/obfuskate_html/bin/obfuskate)
+
+- **Doppelklick** auf `obfuskate.exe` oder `obfuskate` öffnet direkt das Programm, ohne Python-Installation.
 
 ---
 
