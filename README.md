@@ -41,7 +41,7 @@ Bei beiden Versionen (Python & Web) wird eingegebener Text analysiert und bestim
 2. **Starten**:
 
    ~~~bash
-   python obfuscate.py
+   python obfuskate.py
    ~~~
 
    Danach öffnet sich ein GUI-Fenster mit der Textbox und den Buttons:
